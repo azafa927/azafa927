@@ -1,104 +1,69 @@
-# Hi, I'm Anas Zafar 👋
+# Hi, I'm Anas Zafar
 
-I'm a Data Analytics student at SAIT and a Bachelor of Computer Information Systems graduate from Mount Royal University.
+### Data Analytics | Business Intelligence | Data Engineering
 
-I enjoy building data-driven solutions that transform raw data into meaningful insights. My interests include data analytics, business intelligence, cloud technologies, and software development. Through academic projects and industry experience, I've worked with Python, SQL, Azure, Power BI, Java, and AI technologies to solve real-world problems.
+I'm a Data Analytics graduate from the Southern Alberta Institute of Technology (SAIT) and a Bachelor of Computer Information Systems graduate from Mount Royal University.
 
-## 🚀 About Me
+I have industry experience at Suncor Energy, where I worked with cloud data pipelines, business intelligence, reporting automation and data governance.
 
-- 🎓 Data Analytics Post-Diploma Student at SAIT
-- 🎓 Bachelor of Computer Information Systems (Minor in Business)
-- 📍 Calgary, Alberta
-- 💻 Interested in Data Analytics, Business Intelligence, Data Engineering, and AI
-- 🌱 Currently expanding my skills in cloud technologies, machine learning, and data visualization
+## Technical Skills
 
----
+| Category | Technologies |
+|---|---|
+| Programming | Python, SQL, R, Java, JavaScript |
+| Business Intelligence | Power BI, DAX, Power Query, Tableau, Excel |
+| Data Engineering | ETL, Data Modelling, Data Warehousing, Data Quality |
+| Cloud | Azure Data Factory, Azure Databricks, Azure Synapse, Azure Cosmos DB |
+| Databases | SQL Server, MySQL, MongoDB |
+| Machine Learning | Scikit-learn, PyTorch, Fastai, XGBoost |
+| Development Tools | Git, GitHub, Docker, VS Code, SSMS |
 
-## 🛠 Technical Skills
+## Featured Projects
 
-### Programming Languages
-- Python
-- SQL
-- Java
-- JavaScript
-- HTML/CSS
+| Project | Technologies | Focus |
+|---|---|---|
+| [BC Wildfire Intelligence](https://github.com/azafa927/bc-wildfire-climate-analytics) | Python, Power BI, Streamlit | Wildfire and climate analytics |
+| [Calgary 311 Analytics](https://github.com/azafa927/calgary-311-analytics) | SQL, Power BI, DAX | Municipal service analytics |
+| [Calgary Urban Forest Valuation](https://github.com/azafa927/calgary-urban-forest-valuation) | Python, Scikit-learn | Predictive asset valuation |
+| SQL Slowly Changing Dimensions | SQL Server, T-SQL | Data warehousing and ETL |
+| Toybox Retail Analytics | Excel, Power Query | Business analytics and forecasting |
+| Movie Review NLP | Python, Fastai, NLP | Sentiment classification |
 
-### Data & Analytics
-- Pandas
-- NumPy
-- Matplotlib
-- Power BI
-- Tableau
-- Excel
+## Professional Experience
 
-### Databases
-- SQL Server
-- MySQL
-- MongoDB
+### Suncor Energy — Internship
+January 2023 – December 2023
 
-### Cloud & Tools
-- Microsoft Azure
-- Azure Data Factory
-- Azure Databricks
-- Azure Synapse
-- Git
-- GitHub
-- Docker
-- SSMS
-- Power Automate
-- Jira
-- Figma
+- Developed and supported ETL pipelines using Microsoft Azure.
+- Automated Power BI reporting processes, improving reporting efficiency.
+- Contributed to data governance and licensing optimization.
+- Developed data quality monitoring and validation solutions.
+- Supported cybersecurity and operational reporting.
 
----
+## Education
 
-## 📌 Featured Projects
+**Southern Alberta Institute of Technology (SAIT)**  
+Data Analytics
 
-### 🏠 Calgary Short-Term Rental Market Analysis
-Analyzed Calgary's short-term rental licensing data using Python to identify trends, clean datasets, and create visualizations that support business decision-making.
+**Mount Royal University**  
+Bachelor of Computer Information Systems — Minor in Business
 
-**Tech:** Python, Pandas, Matplotlib
+## Certifications
 
----
+- Microsoft Certified: Azure Data Fundamentals
 
-### 📊 AdventureWorks SQL Analysis
-A collection of SQL business problems demonstrating joins, CTEs, window functions, aggregations, ranking, and analytical queries.
+## Currently Learning
 
-**Tech:** SQL Server, T-SQL
+- Microsoft Fabric
+- Databricks
+- Snowflake
+- Agentic AI
+- Full-stack application development
 
----
+## Connect With Me
 
-### 📈 Traffic Incident Analysis
-Performed exploratory data analysis and data visualization on public traffic incident data to uncover trends and insights.
+- Location: Calgary, Alberta, Canada
+- [LinkedIn](https://www.linkedin.com/in/anaszafar1)
+- [GitHub](https://github.com/azafa927)
 
-**Tech:** Python, Pandas, Matplotlib
-
----
-
-### 🤖 Workout Planning Chatbot
-Built an AI-powered chatbot using Retrieval-Augmented Generation (RAG) with Flowise AI, Pinecone, and ChatGPT to generate personalized workout recommendations.
-
----
-
-### 🧱 BrickSort LEGO AI
-Developed a mobile application using React Native and Google Cloud AutoML Vision for LEGO object recognition.
-
----
-
-## 💼 Experience
-
-Previously worked as a Technical Business Analyst Intern at **Suncor Energy**, where I:
-
-- Developed Power BI dashboards
-- Built Azure ETL pipelines
-- Improved reporting automation
-- Enhanced data governance
-- Supported cybersecurity reporting
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: www.linkedin.com/in/anaszafar1
-- Email: anaszafar101@gmail.com
-
-Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+Open to opportunities in Data Analytics, Business Intelligence, Data Engineering and related technology roles.
