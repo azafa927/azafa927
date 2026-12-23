@@ -1,4 +1,4 @@
-# Hi, I'm Anas Zafar 👋
+# Hi, I'm Anas Zafar 
 
 ### Data Analytics | Business Intelligence | Data Engineering
 
