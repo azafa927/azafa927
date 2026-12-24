@@ -78,7 +78,7 @@ Data Analytics Post-Diploma (DAAN) Dec 2026
 
 ### Mount Royal University
 
-Bachelor of Computer Information Systems  April 2024
+Bachelor of Computer Information Systems  Apr 2024
 Minor in Business
 
 ## Certifications
