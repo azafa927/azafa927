@@ -39,13 +39,13 @@ Predictive analytics project using regression modelling to estimate the monetary
 
 **Technologies:** Python, Pandas, Scikit-learn, Regression Analysis
 
-### 4. SQL Slowly Changing Dimensions
+### 4. [SQL Slowly Changing Dimensions](https://github.com/azafa927/sql-slowly-changing-dimensions)
 
 Data warehousing solution demonstrating Slowly Changing Dimension Types 0, 1 and 2, historical employee tracking, fact table loading and data validation.
 
 **Technologies:** SQL Server, T-SQL, ETL, Dimensional Modelling
 
-### 5. Toybox Retail Analytics
+### 5. [Toybox Retail Analytics](https://github.com/azafa927/toybox-retail-analytics)
 
 Business intelligence solution examining retail sales, profitability, store performance, financial forecasting and what-if scenario analysis.
 
@@ -108,6 +108,7 @@ Areas of continued learning and development:
 - **Location:** Calgary, Alberta, Canada
 - **LinkedIn:** [Anas Zafar](https://www.linkedin.com/in/anaszafar1)
 - **GitHub:** [azafa927](https://github.com/azafa927)
+- **Portfolio:** [anaszafar.vercel.app](https://anaszafar.vercel.app/)
 
 Open to opportunities in Data Analytics, Business Intelligence, Data Engineering and related technology roles.
 
