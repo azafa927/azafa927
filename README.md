@@ -27,8 +27,6 @@ An end-to-end analytics solution exploring historical wildfire activity, climate
 
 **Technologies:** Python, Power BI, Streamlit, DAX, Power Query
 
-[Live Application](https://bc-wildfire-climate-analytics.streamlit.app)
-
 ### 2. [Calgary 311 Analytics](https://github.com/azafa927/calgary-311-analytics)
 
 Municipal service request analysis focused on service demand, resolution times, operational performance and request backlogs using dimensional modelling and business intelligence.
@@ -61,7 +59,7 @@ Natural language processing project exploring text preprocessing, topic modellin
 
 ## Professional Experience
 
-### Suncor Energy — Data Engineer Intern
+### Suncor Energy — Technical Business Analyst Intern
 
 January 2023 – December 2023 | Calgary, Alberta
 
@@ -76,11 +74,11 @@ January 2023 – December 2023 | Calgary, Alberta
 
 ### Southern Alberta Institute of Technology (SAIT)
 
-Post-Graduate Program in Data Analytics
+Data Analytics Post-Diploma (DAAN) Dec 2026
 
 ### Mount Royal University
 
-Bachelor of Computer Information Systems  
+Bachelor of Computer Information Systems  April 2024
 Minor in Business
 
 ## Certifications
